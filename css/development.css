@@ -1,0 +1,119 @@
+
+/* =========================================
+DEVELOPMENT PAGE
+========================================= */
+
+.development-page {
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 10%;
+}
+
+.development-hero {
+    padding: 50px 0 65px;
+    border-bottom: 1px solid var(--border);
+}
+
+.development-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 55px);
+    color: var(--text);
+    margin: 15px 0;
+}
+
+.development-hero h1 span,
+.development-section h2 span {
+    color: var(--magenta);
+}
+
+.development-hero p:last-child,
+.section-description {
+    max-width: 650px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.development-section {
+    padding: 55px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.development-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--text);
+    margin-bottom: 25px;
+}
+
+.development-section .card {
+    padding: 25px;
+    margin-bottom: 18px;
+    border-radius: 5px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+}
+
+.project-development-card {
+    border-left: 3px solid var(--magenta) !important;
+}
+
+.project-development-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--text);
+    margin: 15px 0;
+}
+
+.project-development-card p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.project-number {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    color: var(--magenta);
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.project-tags span {
+    display: inline-block;
+    padding: 7px 12px;
+    border: 1px solid #63304E;
+    border-radius: 20px;
+    background: #291624;
+    color: var(--light-magenta);
+    font-size: 11px;
+}
+
+.future-section {
+    border-bottom: none;
+}
+
+/* DEVELOPMENT RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .development-page {
+        padding: 40px 7%;
+    }
+}
+
+@media (max-width: 650px) {
+    .development-page {
+        padding: 30px 6%;
+    }
+
+    .development-section {
+        padding: 40px 0;
+    }
+
+    .development-section h2 {
+        font-size: 27px;
+    }
+}

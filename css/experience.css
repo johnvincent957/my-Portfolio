@@ -1,0 +1,123 @@
+
+/* =========================================
+EXPERIENCE PAGE
+========================================= */
+
+.experience-page {
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 10%;
+}
+
+.experience-hero {
+    padding: 55px 0 65px;
+    border-bottom: 1px solid var(--border);
+}
+
+.experience-hero h1 {
+    max-width: 750px;
+    color: var(--text);
+}
+
+.experience-hero p {
+    max-width: 650px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.experience-section {
+    padding: 55px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.experience-section h2 {
+    color: var(--text);
+    margin-bottom: 28px;
+}
+
+.experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.experience-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--magenta);
+    border-radius: 8px;
+    padding: 25px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(214, 51, 132, 0.10);
+}
+
+.experience-card h3 {
+    color: var(--text);
+    margin-bottom: 10px;
+}
+
+.experience-date {
+    display: block;
+    color: var(--light-magenta);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.experience-card p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.experience-card ul {
+    margin-top: 12px;
+    color: var(--muted);
+}
+
+.experience-closing {
+    padding: 55px 30px;
+    text-align: center;
+    background: var(--surface);
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+
+.experience-closing h2 {
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.experience-closing p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--muted);
+}
+
+/* EXPERIENCE RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .experience-page {
+        padding: 40px 7%;
+    }
+}
+
+@media (max-width: 600px) {
+    .experience-page {
+        padding: 30px 6%;
+    }
+
+    .experience-section {
+        padding: 40px 0;
+    }
+
+    .experience-closing {
+        padding: 40px 20px;
+    }
+}
