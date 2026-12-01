@@ -1,79 +1,29 @@
 
-// Welcome message when the website loads
-window.addEventListener("load", function() {
-    console.log("Welcome to my Personal Portfolio!");
-});
-
-// Display a message when the Explore More button is clicked
-document.querySelector(".btn").addEventListener("click", function() {
-    console.log("Thank you for visiting my portfolio!");
-});
-
-/* =========================================
-MOBILE NAVIGATION
-========================================= */
-
 document.addEventListener("DOMContentLoaded", function () {
 
     const menuToggle = document.getElementById("menuToggle");
     const navLinks = document.getElementById("navLinks");
 
+    // Mobile navigation
     if (menuToggle && navLinks) {
-
         menuToggle.addEventListener("click", function () {
-
             navLinks.classList.toggle("show");
-
-            const isOpen = navLinks.classList.contains("show");
-
-            menuToggle.setAttribute("aria-expanded", isOpen);
-
-            menuToggle.textContent = isOpen ? "✕" : "☰";
-
         });
-
     }
 
+    // Automatically highlight the current page
+    const currentPage = window.location.pathname.split("/").pop() || "index.html";
 
-    /* =====================================
-PORTFOLIO PROJECT FILTERS
-    ===================================== */
+    const links = document.querySelectorAll(".nav-links a");
 
-    const filterButtons = document.querySelectorAll(".filter-btn");
-    const projectCards = document.querySelectorAll(".project-card");
+    links.forEach(function (link) {
+        const linkPage = link.getAttribute("href");
 
-    filterButtons.forEach(function (button) {
-
-        button.addEventListener("click", function () {
-
-            const selectedFilter = button.getAttribute("data-filter");
-
-            // Update active filter button
-            filterButtons.forEach(function (btn) {
-                btn.classList.remove("active");
-            });
-
-            button.classList.add("active");
-
-            // Show or hide project cards
-            projectCards.forEach(function (card) {
-
-                const category = card.getAttribute("data-category");
-
-                if (selectedFilter === "all" || category === selectedFilter) {
-
-                    card.style.display = "";
-
-                } else {
-
-                    card.style.display = "none";
-
-                }
-
-            });
-
-        });
-
+        if (linkPage === currentPage) {
+            link.classList.add("active");
+        } else {
+            link.classList.remove("active");
+        }
     });
 
 });

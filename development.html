@@ -1,260 +1,188 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Development | John Vincent Retirado Abasolo</title>
+    <title>JVA | Development</title>
 
-    <!-- GOOGLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Nunito+Sans:wght@300;400;600;700;800&family=Oswald:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
-
+    <link rel="stylesheet" href="css/development.css">
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
+<header class="navbar">
+    <a href="index.html" class="logo">JVA<span>.</span></a>
 
-    <header class="navbar">
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+    </button>
 
-        <a href="index.html" class="logo">
-            JVA<span>.</span>
-        </a>
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="experience.html">Experience</a>
+        <a href="development.html" class="active">Development</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
 
-        <button class="menu-toggle" id="menuToggle"
-                aria-label="Toggle navigation"
-                aria-expanded="false">
-            ☰
-        </button>
+<main class="development-page">
 
-        <nav class="nav-links" id="navLinks">
+    <!-- INTRODUCTION -->
+    <section class="development-intro">
 
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="portfolio.html">Portfolio</a>
-            <a href="experience.html">Experience</a>
-            <a href="development.html" class="active">Development</a>
-            <a href="contact.html">Contact</a>
+        <p class="eyebrow">SKILLS & TECHNOLOGIES / 05</p>
 
-        </nav>
+        <h1>
+            Building skills for
+            <span>what comes next.</span>
+        </h1>
 
-    </header>
+        <p>
+            The tools, programming concepts, and creative skills
+            I continue to explore as an Information Technology student.
+        </p>
 
+    </section>
 
-    <!-- MAIN DEVELOPMENT CONTENT -->
+    <!-- SKILLS -->
+    <section class="skills-dashboard">
 
-    <main class="development-page">
+        <div class="skills-heading">
 
-        <section class="development-hero">
+            <p class="eyebrow">MY TECHNICAL TOOLKIT</p>
 
-            <p class="section-label">MY LEARNING JOURNEY</p>
+            <h2>Areas of exploration.</h2>
 
-            <h1>
-                Learning, building,
-                <span>and improving.</span>
-            </h1>
+        </div>
 
-            <p>
-                My development journey is centered on exploring
-                technology, strengthening my programming skills,
-                and turning ideas into practical projects.
-                Every experience gives me an opportunity to learn
-                something new and improve what I can create.
-            </p>
+        <div class="skill-category">
 
-        </section>
+            <div class="skill-icon">01</div>
 
-
-        <!-- DEVELOPMENT SKILLS -->
-
-        <section class="development-section">
-
-            <p class="section-label">01 / WHAT I'M LEARNING</p>
-
-            <h2>My Development <span>Skills.</span></h2>
-
-            <div class="card">
+            <div class="skill-details">
 
                 <h3>Web Development</h3>
 
                 <p>
-                    I am learning how to create websites using
-                    HTML, CSS, and JavaScript. I use HTML to
-                    structure web pages, CSS to design their
-                    appearance, and JavaScript to add functionality
-                    and interactivity.
+                    Creating and styling websites while exploring
+                    the structure and behavior of web pages.
                 </p>
 
-            </div>
-
-
-            <div class="card">
-
-                <h3>Java Programming</h3>
-
-                <p>
-                    I am developing my programming knowledge
-                    using Java. I practice object-oriented
-                    programming concepts such as classes,
-                    objects, constructors, inheritance,
-                    encapsulation, and polymorphism.
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <!-- MY PROJECTS -->
-
-        <section class="development-section">
-
-            <p class="section-label">02 / WHAT I'VE BUILT</p>
-
-            <h2>My Projects <span>and Applications.</span></h2>
-
-            <p class="section-description">
-                These projects represent my experience in
-                applying programming concepts and web
-                development skills to practical ideas.
-            </p>
-
-
-            <!-- PROJECT 01 -->
-
-            <div class="card project-development-card">
-
-                <span class="project-number">PROJECT 01</span>
-
-                <h3>School Canteen Order Processing</h3>
-
-                <p>
-                    A Java desktop application designed to
-                    organize and manage customer orders in
-                    a school canteen. The system allows
-                    employees to add customer orders, display
-                    pending orders, serve the next order,
-                    and search for orders using their
-                    order numbers.
-                </p>
-
-                <p>
-                    Through this project, I apply object-oriented
-                    programming, classes and objects, constructors,
-                    encapsulation, inheritance, and data structures
-                    to create an organized order-processing system.
-                </p>
-
-                <div class="project-tags">
-                    <span>Java</span>
-                    <span>Java Swing</span>
-                    <span>OOP</span>
-                    <span>Data Structures</span>
-                </div>
-
-            </div>
-
-
-            <!-- PROJECT 02 -->
-
-            <div class="card project-development-card">
-
-                <span class="project-number">PROJECT 02</span>
-
-                <h3>MotoDeals</h3>
-
-                <p>
-                    MotoDeals is a motorcycle-related website
-                    project focused on presenting motorcycle
-                    deals and helping visitors explore
-                    available options through a digital platform.
-                </p>
-
-                <p>
-                    This project allows me to develop my
-                    understanding of website structure,
-                    visual design, content organization,
-                    and user-friendly navigation while
-                    applying front-end web development skills.
-                </p>
-
-                <div class="project-tags">
+                <div class="skill-tags">
                     <span>HTML</span>
                     <span>CSS</span>
                     <span>JavaScript</span>
-                    <span>Web Design</span>
                 </div>
 
             </div>
 
-        </section>
+        </div>
 
+        <div class="skill-category">
 
-        <!-- FUTURE GOALS -->
+            <div class="skill-icon">02</div>
 
-        <section class="development-section future-section">
+            <div class="skill-details">
 
-            <p class="section-label">03 / LOOKING AHEAD</p>
-
-            <h2>My Future Development <span>Goals.</span></h2>
-
-            <div class="card">
+                <h3>Programming</h3>
 
                 <p>
-                    I want to continue improving my skills
-                    in web development, Java programming,
-                    database management, and software
-                    development. I also aim to explore
-                    new technologies, work on more challenging
-                    projects, and create useful applications
-                    that solve real-world problems.
+                    Developing programming logic and practicing
+                    object-oriented programming concepts.
                 </p>
 
-                <p>
-                    I know that there is still a lot to learn,
-                    but I see every challenge as an opportunity
-                    to improve and become a more capable
-                    developer.
-                </p>
+                <div class="skill-tags">
+                    <span>Java</span>
+                    <span>Classes & Objects</span>
+                    <span>Inheritance</span>
+                    <span>Polymorphism</span>
+                </div>
 
             </div>
 
-        </section>
+        </div>
 
-    </main>
+        <div class="skill-category">
 
+            <div class="skill-icon">03</div>
 
-    <!-- FOOTER -->
+            <div class="skill-details">
 
-    <footer class="footer">
+                <h3>Application Development</h3>
 
-        <a href="index.html" class="logo">
-            JVA<span>.</span>
-        </a>
+                <p>
+                    Exploring desktop application interfaces and
+                    system functionality through practical projects.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Java Swing</span>
+                    <span>NetBeans</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FUTURE GOALS -->
+    <section class="development-goals">
+
+        <p class="eyebrow">LOOKING AHEAD</p>
+
+        <h2>What I want to develop next.</h2>
+
+        <div class="goal-list">
+
+            <p>
+                <span>01 /</span>
+                Improve my programming and problem-solving abilities.
+            </p>
+
+            <p>
+                <span>02 /</span>
+                Create more functional and user-friendly websites.
+            </p>
+
+            <p>
+                <span>03 /</span>
+                Gain more experience building complete applications.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CLOSING -->
+    <section class="development-ending">
+
+        <h2>Learning never stays in one place.</h2>
 
         <p>
-            Curious mind. Growing skills. Endless possibilities.
+            Every new skill opens another possibility
+            to create something meaningful.
         </p>
 
-        <span>
-            © 2026 JOHN VINCENT RETIRADO ABASOLO.
-            ALL RIGHTS RESERVED.
-        </span>
+    </section>
 
-    </footer>
+</main>
 
+<footer class="footer">
+    <a href="index.html" class="logo">JVA<span>.</span></a>
+    <p>© 2026 JOHN VINCENT RETIRADO ABASOLO. ALL RIGHTS RESERVED.</p>
+</footer>
 
-    <!-- JAVASCRIPT -->
-
-    <script src="js/script.js"></script>
+<script src="js/script.js"></script>
 
 </body>
 </html>

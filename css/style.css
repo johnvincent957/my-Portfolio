@@ -1,8 +1,8 @@
 
 /* =========================================
-JVA - PERSONAL PORTFOLIO
-SHARED WEBSITE STYLES
-Theme: Black, White, and Magenta
+   JVA - PERSONAL PORTFOLIO
+   SHARED WEBSITE STYLES
+   Theme: Black, White, and Magenta
 ========================================= */
 
 /* COLOR PALETTE */
@@ -35,7 +35,7 @@ html {
 body {
     background: var(--background);
     color: var(--text);
-    font-family: 'DM Sans', Arial, sans-serif;
+    font-family: 'Oswald', 'Nunito Sans', 'Manrope', sans-serif;
     line-height: 1.7;
 }
 
@@ -53,12 +53,12 @@ img {
 
 .navbar {
     width: 100%;
-    min-height: 80px;
-    padding: 18px 8%;
+    min-height: 75px;
+    padding: 15px 5%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 25px;
+    gap: 15px;
     background: var(--background);
     border-bottom: 1px solid var(--border);
     position: sticky;
@@ -66,11 +66,13 @@ img {
     z-index: 1000;
 }
 
+/* LOGO */
+
 .logo {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 27px;
-    font-weight: 700;
-    letter-spacing: 2px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 3px;
     color: var(--text);
     white-space: nowrap;
 }
@@ -79,18 +81,23 @@ img {
     color: var(--magenta);
 }
 
+/* NAVIGATION LINKS */
+
 .nav-links {
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    gap: 27px;
+    gap: 18px;
 }
 
 .nav-links a {
     position: relative;
     color: var(--text);
-    font-size: 14px;
-    font-weight: 500;
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
     transition: color 0.3s ease;
 }
 
@@ -138,16 +145,14 @@ section {
     text-transform: uppercase;
 }
 
+/* HEADINGS */
+
 h1,
 h2,
 h3 {
     color: var(--text);
     line-height: 1.25;
-}
-
-h1,
-h2 {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display', 'Agrave Pro', 'Manrope', sans-serif;
 }
 
 h1 {
@@ -165,8 +170,11 @@ h3 {
     margin-bottom: 12px;
 }
 
+/* PARAGRAPHS */
+
 p {
     color: var(--muted);
+    font-family: 'Nunito Sans', 'Manrope', sans-serif;
     margin-bottom: 16px;
 }
 
@@ -176,7 +184,7 @@ em {
     color: var(--magenta);
 }
 
-/* HERO SECTION */
+/* OLD HERO SECTION */
 
 .hero {
     min-height: 620px;
@@ -216,8 +224,24 @@ em {
 }
 
 .hero-image {
-    text-align: center;
-    flex-shrink: 0;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 190px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid var(--magenta);
+    box-shadow: 0 0 20px rgba(214, 51, 132, 0.3);
+    transition: 0.3s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 30px rgba(214, 51, 132, 0.5);
 }
 
 .image-frame {
@@ -242,6 +266,51 @@ em {
     color: var(--muted);
 }
 
+/* MAIN PAGE PROFILE PHOTO */
+
+.home-portrait {
+    width: 200px;
+    max-width: 100%;
+    flex-shrink: 0;
+    margin-left: auto;
+}
+
+.home-portrait img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: center;
+    border: 3px solid var(--magenta);
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(214, 51, 132, 0.3);
+    transition: 0.3s ease;
+}
+
+.home-portrait img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 30px rgba(214, 51, 132, 0.5);
+}
+
+.portrait-caption {
+    display: block;
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-align: center;
+}
+
+/* MAIN PAGE INTRODUCTION POSITION */
+
+.home-hero {
+    padding-top: 45px;
+}
+
+.home-content {
+    transform: translateY(-20px);
+}
+
 /* BUTTONS */
 
 .btn-primary,
@@ -249,8 +318,10 @@ em {
     display: inline-block;
     padding: 12px 24px;
     border-radius: 4px;
-    font-size: 13px;
-    font-weight: 600;
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
     transition: all 0.3s ease;
 }
 
@@ -436,7 +507,25 @@ textarea::placeholder {
     color: #928591;
 }
 
-/* RESPONSIVE DESIGN */
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+/* TABLETS AND SMALL LAPTOPS */
+
+@media (max-width: 1000px) {
+    .logo {
+        font-size: 25px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+}
 
 @media (max-width: 900px) {
     .navbar {
@@ -444,7 +533,7 @@ textarea::placeholder {
     }
 
     .nav-links {
-        gap: 16px;
+        gap: 12px;
     }
 
     .hero {
@@ -461,6 +550,8 @@ textarea::placeholder {
         padding: 65px 7%;
     }
 }
+
+/* MOBILE PHONES */
 
 @media (max-width: 700px) {
     .navbar {
@@ -507,7 +598,20 @@ textarea::placeholder {
     .projects-grid {
         grid-template-columns: 1fr;
     }
+
+    /* HOME PAGE PHOTO ON MOBILE */
+
+    .home-portrait {
+        width: 200px;
+        margin: 30px auto 0;
+    }
+
+    .home-portrait img {
+        height: 260px;
+    }
 }
+
+/* SMALL MOBILE PHONES */
 
 @media (max-width: 420px) {
     .logo {
@@ -525,5 +629,17 @@ textarea::placeholder {
 
     section {
         padding: 55px 6%;
+    }
+
+    .home-portrait {
+        width: 180px;
+    }
+
+    .home-portrait img {
+        height: 235px;
+    }
+
+    .home-content {
+        transform: translateY(-15px);
     }
 }
